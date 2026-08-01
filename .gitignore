@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+env/
+frontend/node_modules/
+
+# Production build
+dist/
+build/
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables & local data
+.env
+*.log
+backend/app/scanner/watchlist_store.json
+backend/app/scanner/notifications_store.json
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
